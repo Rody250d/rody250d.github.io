@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://rody250d.github.io/sitemap.xml
+Sitemap: https://rodneyakueson.github.io/sitemap.xml
