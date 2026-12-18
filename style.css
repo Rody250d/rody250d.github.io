@@ -125,3 +125,38 @@ body:not(.home) .podcast-card{max-width:890px}
 @media(max-width:1100px){.credential-logos{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px 12px}.logo-art{height:100px}.journey-list article{grid-template-columns:110px 1fr}}
 @media(max-width:800px){.credential-logos{grid-template-columns:repeat(3,minmax(0,1fr))}.journey-list article{grid-template-columns:130px 1fr}.credential-logo figcaption{font-size:.78rem}.podcast-card{grid-template-columns:125px 1fr;padding:22px;gap:24px}}
 @media(max-width:520px){.logo-strip{padding-block:27px 32px}.credential-logos{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 10px}.logo-art{height:90px;padding:12px;border-radius:14px}.credential-logo figcaption{font-size:.76rem}.logo-strip>p{margin-bottom:15px}.venture .venture-logo{width:192px;height:105px;border-radius:16px;padding:13px 22px}.journey-list article{grid-template-columns:1fr;gap:10px}.journey-list .career-period{flex-direction:row;align-items:center;flex-wrap:wrap;gap:8px;font-size:.74rem}.career-duration{margin-top:0}.impact-metrics{gap:5px}.impact-metrics>div{padding:9px 5px}.impact-metrics strong{font-size:clamp(.97rem,4vw,1.33rem)}.impact-metrics small{font-size:.65rem}.podcast-card{grid-template-columns:1fr;gap:20px;padding:23px;border-radius:20px}.podcast-art{aspect-ratio:16/7;max-height:155px}.audio-bars{bottom:8%;}.audio-icon{transform:translateY(-25%);font-size:3.5rem}.podcast-info h3{font-size:2rem}}
+
+/* Signature institutionnelle : un seul bandeau, sept logos à taille optique. */
+.logo-strip{display:block;padding:28px 0 34px}
+.logo-strip>p{margin:0 auto 13px;max-width:970px;font-size:.67rem;font-weight:600;letter-spacing:.14em;text-align:center;color:#a6b1b8}
+.credential-logos{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));align-items:center;gap:8px;max-width:970px;margin-inline:auto;padding:10px 15px;background:#fff;border:1px solid #fff;border-radius:12px;box-shadow:0 6px 24px #0000000f}
+.credential-logo{display:flex;position:relative;align-items:center;justify-content:center;margin:0;min-width:0;gap:0}
+.logo-strip .logo-art{display:flex;align-items:center;justify-content:center;height:48px;min-height:0;width:100%;padding:0 2px;background:transparent;border:0;border-radius:0;overflow:visible}
+.logo-strip .logo-art img{display:block;width:auto;height:auto;max-width:min(100%,108px);max-height:37px;object-fit:contain;filter:none}
+.logo-strip .logo-ut2j img{max-width:min(100%,112px);max-height:35px}
+.logo-strip .logo-paris img{max-width:min(100%,108px);max-height:32px}
+.logo-strip .logo-fub img{max-width:min(100%,85px);max-height:37px}
+.logo-strip .logo-idfm img{max-width:min(100%,112px);max-height:34px}
+.logo-strip .logo-ministere img{max-width:min(100%,72px);max-height:46px}
+.logo-strip .logo-cgi img{max-width:min(100%,68px);max-height:34px}
+.logo-strip .logo-parisco img{max-width:min(100%,105px);max-height:33px}
+.logo-strip .logo-art.is-unavailable img{display:none}
+.logo-strip .logo-fallback{font-size:.67rem;line-height:1.2;font-weight:650;letter-spacing:0;padding:0 3px}
+.credential-logo figcaption.credential-caption{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;display:block;border:0}
+.venture .venture-logo,.standalone-logo{width:clamp(148px,18vw,205px);height:clamp(70px,8vw,95px);padding:12px 19px;margin:14px 0 15px;border-radius:14px;box-shadow:none;background:#fff}
+.venture-logo img{width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain}
+.venture-logo .logo-fallback{font-size:clamp(1.6rem,3vw,2.4rem)}
+@media(max-width:850px){
+  .credential-logos{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 12px;max-width:590px;padding:12px 14px}
+  .credential-logo{flex:0 0 calc((100% - 36px)/4);max-width:calc((100% - 36px)/4)}
+  .logo-strip .logo-art{height:44px}
+}
+@media(max-width:520px){
+  .logo-strip{padding:21px 0 28px}
+  .logo-strip>p{margin-bottom:10px}
+  .credential-logos{gap:8px 10px;padding:12px 9px;border-radius:11px}
+  .credential-logo{flex-basis:calc((100% - 20px)/3);max-width:calc((100% - 20px)/3)}
+  .logo-strip .logo-art{height:42px}
+  .logo-strip .logo-ministere img{max-height:41px}
+  .venture .venture-logo,.standalone-logo{width:148px;height:70px;padding:10px 16px}
+}
