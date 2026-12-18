@@ -174,3 +174,46 @@ body:not(.home) .podcast-card{max-width:890px}
   .logo-strip .logo-ut2j,.logo-strip .logo-parisco{flex-basis:46%;max-width:46%}
   .logo-strip .logo-ut2j img,.logo-strip .logo-parisco img{height:40px;max-height:40px}
 }
+
+/* Signature discrète sur le fond du site, avec poids optique par marque. */
+.logo-strip{padding:27px 0 32px}
+.logo-strip>p{margin-bottom:19px;color:#a6b1b8}
+.credential-logos{background:transparent;border:0;border-radius:0;box-shadow:none;padding:0 6px;max-width:970px;gap:12px}
+.logo-strip .logo-art{height:48px;background:transparent;border:0;overflow:visible}
+.logo-strip .logo-art img{
+  width:min(100%,var(--mark-width,112px));
+  height:var(--mark-height,34px);
+  max-width:100%;
+  max-height:var(--mark-height,34px);
+  object-fit:contain;
+  /* Les aplats blancs deviennent noirs puis se fondent dans le fond sombre.
+     Le dessin du logo reste intact ; toutes les marques passent en tonalité claire. */
+  filter:grayscale(1) invert(1) brightness(var(--mark-light,1.8)) contrast(1.25);
+  mix-blend-mode:screen;
+  opacity:var(--mark-opacity,.80);
+}
+.logo-strip .logo-ut2j{--mark-width:156px;--mark-height:40px;--mark-light:1.75;--mark-opacity:.86}
+.logo-strip .logo-paris{--mark-width:112px;--mark-height:32px;--mark-opacity:.78}
+.logo-strip .logo-fub{--mark-width:77px;--mark-height:36px;--mark-light:1.85;--mark-opacity:.80}
+.logo-strip .logo-idfm{--mark-width:128px;--mark-height:33px;--mark-light:1.85;--mark-opacity:.85}
+.logo-strip .logo-ministere{--mark-width:66px;--mark-height:45px;--mark-light:1.8;--mark-opacity:.85}
+.logo-strip .logo-cgi{--mark-width:65px;--mark-height:30px;--mark-opacity:.76}
+.logo-strip .logo-parisco{--mark-width:130px;--mark-height:35px;--mark-light:1.8;--mark-opacity:.84}
+.logo-strip .logo-art.is-unavailable img{display:none}
+.logo-strip .logo-fallback{color:#cbd4d6;font-size:.73rem;font-weight:600;line-height:1.2}
+@media(min-width:851px){
+  .credential-logos{grid-template-columns:1.35fr 1.05fr .85fr 1.2fr .85fr .8fr 1.2fr}
+}
+@media(max-width:850px){
+  .credential-logos{padding:0 8px;gap:13px 12px}
+  .logo-strip .logo-art{height:46px}
+}
+@media(max-width:520px){
+  .logo-strip{padding:23px 0 27px}
+  .logo-strip>p{margin-bottom:15px}
+  .credential-logos{padding:0;gap:12px 10px}
+  .logo-strip .logo-art{height:44px}
+  .logo-strip .logo-ministere{--mark-height:42px}
+  .logo-strip .logo-ut2j{--mark-height:36px}
+  .logo-strip .logo-parisco{--mark-height:32px}
+}
