@@ -81,3 +81,47 @@ body:not(.home) main{min-height:70vh;padding-block:clamp(48px,7vw,94px)}body:not
 @media(prefers-reduced-motion:reduce){.spatial-field{display:none}.portrait-halo{transform:none}.hero .hero-copy,.hero .portrait-frame,.hero:hover .portrait-frame,.portrait-location,.spatial-stack,.tilt-card,.theme-list .tilt-card:hover,.creative-photo img,.creative-photo:hover img{transform:none!important}.motion-ready .reveal{opacity:1!important;translate:0 0!important}.vision::after{transform:none}}
 
 @media(prefers-reduced-motion:no-preference){.motion-ready .tilt-card.reveal{transform:perspective(1050px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translate3d(0,var(--lift,0px),0)}.motion-ready .tilt-card.reveal.is-visible{transform:perspective(1050px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translate3d(0,var(--lift,0px),0)}}
+/* Logos, chronologie documentée et média audio */
+.logo-strip{display:block;padding:36px 0 42px}.logo-strip>p{max-width:none;margin:0 0 18px;font-size:.78rem;color:#c3d1d1;letter-spacing:.11em}
+.credential-logos{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));align-items:stretch;gap:12px}
+.credential-logo{display:flex;flex-direction:column;justify-content:flex-start;min-width:0;margin:0;gap:9px}
+.logo-art{position:relative;display:grid;place-items:center;min-height:95px;height:clamp(92px,8.5vw,120px);background:#fff;border-radius:17px;border:1px solid #ffffff50;overflow:hidden;padding:13px}
+.logo-art img{width:100%;height:100%;max-height:100%;object-fit:contain;display:block}
+.logo-art .logo-fallback,.venture-logo .logo-fallback{display:none;font-weight:750;color:#18342d;text-align:center;line-height:1.15;letter-spacing:-.03em}
+.logo-art.is-unavailable img,.venture-logo.is-unavailable img{display:none}.logo-art.is-unavailable .logo-fallback,.venture-logo.is-unavailable .logo-fallback{display:block}
+.credential-logo figcaption{line-height:1.25;color:#e3e9e9;display:flex;flex-direction:column;gap:5px;text-align:center;font-size:.77rem;letter-spacing:-.01em;overflow-wrap:normal}
+.credential-logo figcaption strong{font-weight:620}.credential-logo figcaption small{font-size:.67rem;color:#9eacb1;font-weight:400}
+.venture .venture-logo,.standalone-logo{display:flex;align-items:center;justify-content:center;width:clamp(185px,24vw,310px);height:clamp(91px,12vw,145px);padding:16px 27px;background:#fff;border-radius:23px;border:1px solid #fff;box-shadow:0 16px 45px #0714104f;margin:18px 0 16px;letter-spacing:normal;font-size:clamp(2rem,4vw,4rem);line-height:1}
+.venture-logo img{height:100%;width:100%;object-fit:contain}.venture-logo .logo-fallback{color:#d82e3c!important;font-size:clamp(2rem,4.5vw,3.8rem)}
+.journey-list article{grid-template-columns:minmax(124px,.38fr) 1fr;gap:14px}
+.career-period{display:flex;flex-direction:column;gap:7px;line-height:1.45;letter-spacing:.035em;text-transform:none;font-weight:710;color:var(--accent)}
+.career-duration{display:inline-flex;align-self:flex-start;border-radius:8px;padding:4px 8px;background:#b9f5ce14;border:1px solid #b9f5ce26;color:#d9f7df;font-size:.67rem;font-weight:650;line-height:1.2;letter-spacing:0;text-transform:none}
+.journey-list article>span.career-period{margin-top:0;font-size:.75rem}
+.journey-list h3{margin:0 0 6px;font-size:1.18rem;line-height:1.24}
+.journey-list .career-role,.detailed-timeline .career-role{color:#e2f5e8;margin:0 0 9px;font-weight:620;font-size:.93rem;line-height:1.4}
+.career-source{display:inline-block;font-size:.83rem;font-weight:620;color:#b9f3c5;margin-top:12px;text-underline-offset:4px;text-decoration:none}
+.career-source:hover{text-decoration:underline;color:white}
+.journey-list .career-impact,.detailed-timeline .career-impact{background:radial-gradient(ellipse at 100% 0%,#306b4b4d,transparent 70%),linear-gradient(145deg,#19352b,#14232a);border-color:#b9f5ce4c}
+.impact-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;padding-top:15px;margin-top:15px;border-top:1px solid #b9f5ce2f}
+.impact-metrics>div{display:flex;flex-direction:column;padding:10px 7px;border-radius:12px;background:#b9f5ce0e;border:1px solid #b9f5ce19;line-height:1.2}
+.impact-metrics strong{color:#aef7be;font-weight:780;letter-spacing:-.045em;font-size:clamp(1rem,1.8vw,1.52rem);white-space:nowrap}
+.impact-metrics small{font-size:.66rem;color:#c2d2c8;margin-top:6px;line-height:1.25}
+.journey-list .impact-source,.detailed-timeline .impact-source{margin-top:9px;font-size:.7rem;line-height:1.35;color:#a6c3b5}
+.detailed-timeline .career-period{display:flex;flex-direction:row;align-items:center;flex-wrap:wrap;font-size:.83rem;color:var(--accent);margin-bottom:13px}
+.detailed-timeline .career-duration{font-size:.75rem}
+.detailed-timeline h2{line-height:1.1}.detailed-timeline .impact-metrics strong{font-size:clamp(1.45rem,3vw,2.1rem)}
+.podcast-card{display:grid;grid-template-columns:minmax(155px,.33fr) 1fr;gap:clamp(22px,4vw,48px);background:radial-gradient(ellipse at 0% 50%,#255c5040,transparent 60%),linear-gradient(145deg,#182830,#111b23);border:1px solid #a9f6ad36;border-radius:24px;padding:clamp(22px,4vw,39px);margin:8px 0 20px;align-items:center;position:relative;overflow:hidden}
+.podcast-art{aspect-ratio:1;position:relative;isolation:isolate;border-radius:21px;overflow:hidden;background:radial-gradient(ellipse at 46% 41%,#68d6a64a,transparent 61%),linear-gradient(150deg,#1d403b,#10242e);border:1px solid #b9f5ce33;display:flex;align-items:center;justify-content:center}
+.audio-orbit{position:absolute;width:74%;aspect-ratio:1;border:1px solid #baf7d342;border-radius:50%;box-shadow:0 0 0 10px #baf7d30c,0 0 0 22px #baf7d309;z-index:-1}
+.audio-icon{font-size:clamp(3.2rem,6.6vw,5.5rem);line-height:1;color:#c7ffce;text-shadow:0 8px 25px #84ffb24d;font-weight:650;transform:translateY(-13%)}
+.audio-bars{display:flex;align-items:center;gap:4px;position:absolute;bottom:15%;height:51px;pointer-events:none}
+.audio-bars i{display:block;width:3px;height:var(--bar);background:#b6f5c2;border-radius:3px;opacity:.7;transform-origin:center}
+.podcast-info .eyebrow{font-size:.73rem;color:#b0f3c6;margin-bottom:12px}
+.podcast-info h3{font-size:clamp(1.8rem,3.4vw,3rem);margin-bottom:8px}.podcast-meta{font-size:.85rem;color:#a8bbb8;font-weight:640;margin:0 0 16px!important}.podcast-info>p:not(.eyebrow):not(.podcast-meta){font-size:.95rem;color:#d9e3e1;max-width:680px;margin-bottom:18px}
+.podcast-info audio{width:100%;display:block;max-width:630px;border-radius:28px;height:46px;color-scheme:light}
+.podcast-info .text-link{margin-top:16px;font-size:.85rem;color:#c5f8d4}.podcast-info .text-link:hover{color:white}
+body:not(.home) .podcast-card{max-width:890px}
+@media(prefers-reduced-motion:no-preference){.podcast-card.is-playing .audio-bars i{animation:audio-wave .68s ease-in-out infinite alternate}.podcast-card.is-playing .audio-bars i:nth-child(3n){animation-delay:-.28s}.podcast-card.is-playing .audio-bars i:nth-child(3n+1){animation-delay:-.48s}@keyframes audio-wave{from{transform:scaleY(.5)}to{transform:scaleY(1.05)}}}
+@media(max-width:1100px){.credential-logos{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px 12px}.logo-art{height:100px}.journey-list article{grid-template-columns:110px 1fr}}
+@media(max-width:800px){.credential-logos{grid-template-columns:repeat(3,minmax(0,1fr))}.journey-list article{grid-template-columns:130px 1fr}.credential-logo figcaption{font-size:.78rem}.podcast-card{grid-template-columns:125px 1fr;padding:22px;gap:24px}}
+@media(max-width:520px){.logo-strip{padding-block:27px 32px}.credential-logos{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 10px}.logo-art{height:90px;padding:12px;border-radius:14px}.credential-logo figcaption{font-size:.76rem}.logo-strip>p{margin-bottom:15px}.venture .venture-logo{width:192px;height:105px;border-radius:16px;padding:13px 22px}.journey-list article{grid-template-columns:1fr;gap:10px}.journey-list .career-period{flex-direction:row;align-items:center;flex-wrap:wrap;gap:8px;font-size:.74rem}.career-duration{margin-top:0}.impact-metrics{gap:5px}.impact-metrics>div{padding:9px 5px}.impact-metrics strong{font-size:clamp(.97rem,4vw,1.33rem)}.impact-metrics small{font-size:.65rem}.podcast-card{grid-template-columns:1fr;gap:20px;padding:23px;border-radius:20px}.podcast-art{aspect-ratio:16/7;max-height:155px}.audio-bars{bottom:8%;}.audio-icon{transform:translateY(-25%);font-size:3.5rem}.podcast-info h3{font-size:2rem}}

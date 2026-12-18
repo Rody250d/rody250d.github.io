@@ -228,7 +228,7 @@
 
   // Progressive reveal: content is never hidden without a functioning observer.
   let observer=null;
-  const revealItems=[...document.querySelectorAll(".credentials,.section-heading,.vision-content,.venture,.theme-list article,.journey-list article,.media-row,.creative-copy,.creative-photo,.contact-panel")];
+  const revealItems=[...document.querySelectorAll(".credentials,.section-heading,.vision-content,.venture,.theme-list article,.journey-list article,.media-row,.podcast-card,.creative-copy,.creative-photo,.contact-panel")];
   function setup(){
     if(observer){observer.disconnect();observer=null}
     root.classList.remove("motion-ready");
